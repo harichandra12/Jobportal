@@ -43,7 +43,11 @@ public class LoginServlet extends HttpServlet {
                 default:          resp.sendRedirect(base + "/candidate/dashboard");
             }
         } catch (SQLException e) {
+        	 e.printStackTrace();  
             throw new ServletException(e);
+            
+            
+            
         }
     }
 }

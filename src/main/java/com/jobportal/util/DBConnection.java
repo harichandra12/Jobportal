@@ -8,7 +8,7 @@ public class DBConnection {
     private static final String URL =
         "jdbc:mysql://localhost:3306/jobportal";
     private static final String USER = "root";
-    private static final String PASS = "your_password";
+    private static final String PASS = "hari***123";
 
     public static Connection getConnection() throws SQLException {
         try {
